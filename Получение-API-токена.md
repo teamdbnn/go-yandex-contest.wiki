@@ -15,8 +15,7 @@
 
 ![image](https://github.com/teamdbnn/go-yandex-contest/assets/2788396/702cc7e4-ee93-4cfd-a871-bc76f0d2c8a6)
 
-
-3. Доступ к данным.
+4. Доступ к данным.
 Выбрать из списка
 
 `contest:submit`
