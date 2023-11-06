@@ -27,7 +27,7 @@
 
 ![image](https://github.com/teamdbnn/go-yandex-contest/assets/2788396/5126420a-7dff-4b90-b2e0-b1c8d50ec3bd)
 
-## Получение ключа
+## Получение токена
 
 Перейти в браузере по адресу ```https://oauth.yandex.ru/authorize?response_type=token&client_id=<YOUR ClientID>```
 
